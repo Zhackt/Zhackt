@@ -34,13 +34,7 @@ AI-built apps & games for make.fun bounties — check the repos below. 👇
 
 ## 📊 GitHub Stats
 
-![Zhackt's GitHub stats](https://github-readme-stats.vercel.app/api?username=Zhackt&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zhackt&layout=compact&theme=tokyonight)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Zhackt&theme=tokyonight&hide_border=true)
-
-## 📈 Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Zhackt&theme=tokyo-night&hide_border=true)
 
 ## 🐍 Contribution Snake
 
