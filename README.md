@@ -1,3 +1,9 @@
+<div align="center">
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+BZ+%F0%9F%91%8B;I+build+games+from+my+phone+%F0%9F%93%B1;S.Kom+Graduate+%E2%80%A2+CJ+Kreasi;No+laptop%2C+no+excuses)
+
+</div>
+
 # Hi, I'm BZ 👋
 
 **Bangzhackt** — S.Kom graduate (2025) from Kendari, Sulawesi, Indonesia.
@@ -30,9 +36,24 @@ AI-built apps & games for make.fun bounties — check the repos below. 👇
 
 ![Zhackt's GitHub stats](https://github-readme-stats.vercel.app/api?username=Zhackt&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zhackt&layout=compact&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Zhackt&theme=tokyonight&hide_border=true)
+
+## 📈 Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Zhackt&theme=tokyo-night&hide_border=true)
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zhackt/Zhackt/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zhackt/Zhackt/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Zhackt/Zhackt/output/github-contribution-grid-snake.svg">
+</picture>
 
 ## 📫 Find me
 
 - 🌐 Website: [cj-kreasi.vercel.app](https://cj-kreasi.vercel.app)
 - 💼 LinkedIn: [Marselin Marselin](https://www.linkedin.com/in/marselin-marselin-902310363)
 - 🎵 TikTok: [@cjkreasi](https://www.tiktok.com/@cjkreasi)
+
+![Profile views](https://komarev.com/ghpvc/?username=Zhackt&label=Profile%20views&color=00D4FF&style=flat)
